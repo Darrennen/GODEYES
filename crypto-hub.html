@@ -276,7 +276,7 @@
 <script>
 const REFRESH_MS = 5 * 60 * 1000;
 const CG = 'https://api.coingecko.com/api/v3';
-const LUNARCRUSH_KEY = 'YOUR_LUNARCRUSH_KEY'; // Add your key here
+const LUNARCRUSH_KEY = localStorage.getItem('LUNARCRUSH_KEY') || ''; // Set via: localStorage.setItem('LUNARCRUSH_KEY', 'your_key')
 
 let refreshTimer = REFRESH_MS / 1000;
 let btcChartInstance = null;
